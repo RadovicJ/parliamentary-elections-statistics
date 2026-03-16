@@ -1,0 +1,4 @@
+rik_ana|a.petrovic|r
+rik_petar|p.jovanovic|r
+rik_nikola|n.kojic|r
+gradjanin||g
